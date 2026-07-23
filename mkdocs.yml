@@ -1,0 +1,16 @@
+site_name: Cyra
+site_description: Universal AI provider interface for Python
+site_author: Behrad Ghasemi
+repo_url: https://github.com/justbehrad/cyra
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: teal
+    accent: green
+nav:
+  - Home: index.md
+  - Providers: providers.md
+  - Storage: storage.md
+  - Plugins: plugins.md
+
